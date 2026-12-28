@@ -6,16 +6,16 @@ class Solution {
        public int atmost(int[]nums,int k){
 
         int left =0;
-        int count =0;
-        int result =0;
+        int sum =0;
+        int count=0;
         for(int right =0;right<nums.length;right++){
-            count+=nums[right]%2;
-            while(count>k){
-                count-= nums[left]%2;
+            sum+=nums[right]%2;
+            while(sum>k){
+                sum-= nums[left]%2;
                 left++;
             }
-            result+=(right-left+1);
+            count+=(right-left+1);
         }
-        return result;
+        return count;
     }
 }
